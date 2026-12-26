@@ -1,7 +1,11 @@
-## Covid
+# Covid Java Project
 
-To run it plz type: 
-$ java -jar COVID2.jar 
-to run it in the terminal! Dont forget to make sure you are in the directory where the file is
+An early Java command-line project (`CovidTest.jar`) built in 2020 while learning Java fundamentals.
 
-[](https://i.ibb.co/C9Jg1rg/CoVID-19.png)
+## Run
+
+```bash
+java -jar CovidTest.jar
+```
+
+> Archived early learning project (2020).
